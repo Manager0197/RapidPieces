@@ -1,0 +1,1 @@
+{"name":"RapidPieces","short_name":"RapidPieces","description":"Achetez et vendez vos pièces détachées au Mali.","start_url":"/","display":"standalone","background_color":"#f9fafb","theme_color":"#181a20","lang":"en","scope":"/","orientation":"portrait","icons":[{"src":"icon.svg","sizes":"192x192 512x512","type":"image/svg+xml","purpose":"any maskable"}]}
